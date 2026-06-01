@@ -1,109 +1,54 @@
 <script lang="ts">
-	import { cn } from '$lib/utils';
 	import DirectusImage from '../shared/DirectusImage.svelte';
-	import BaseText from '$lib/components/ui/Text.svelte';
-	import ButtonGroup from './ButtonGroup.svelte';
-	import Headline from '../ui/Headline.svelte';
-	import Tagline from '../ui/Tagline.svelte';
 	import setAttr from '$lib/directus/visualEditing';
+	import type { BlockButton } from '$lib/types/directus-schema';
+
+	interface HeroButton {
+		id: string;
+		label?: string | null;
+		url?: string | null;
+		type?: BlockButton['type'];
+		page?: { permalink?: string | null };
+		post?: { slug?: string | null };
+	}
+
 	interface Props {
 		data: {
 			id: string;
-			title: string;
-			headline: string;
-			tagline: string;
-			layout: 'center' | 'left' | 'right';
-			description: string;
-			alignment: 'left' | 'center' | 'right';
-			image: string;
+			headline?: string | null;
+			tagline?: string | null;
+			description?: string | null;
+			image?: string | null;
 			button_group?: {
 				id: string;
-				buttons: Array<{
-					id: string;
-					label: string | null;
-					variant: string | null;
-					url: string | null;
-					type: 'url' | 'page' | 'post';
-					pagePermalink?: string | null;
-					postSlug?: string | null;
-				}>;
+				buttons: HeroButton[];
 			};
 		};
 	}
 
 	let { data }: Props = $props();
-	const { alignment, headline, description, image, button_group, tagline, layout, id } =
-		$derived(data);
+
+	const { headline, image, button_group, id } = $derived(data);
+	const buttons = $derived(button_group?.buttons ?? []);
+
+	function getButtonHref(button: HeroButton): string | undefined {
+		if (button.type === 'page' && button.page?.permalink) return button.page.permalink;
+		if (button.type === 'post' && button.post?.slug) return `/blog/${button.post.slug}`;
+		return button.url ?? undefined;
+	}
 </script>
 
-<section
-	class={cn(
-		'relative mx-auto flex w-full flex-col gap-6 md:gap-12',
-		layout === 'center'
-			? 'items-center text-center'
-			: layout === 'right'
-				? 'items-center md:flex-row-reverse'
-				: 'items-center md:flex-row'
-	)}
->
-	<div
-		class={cn(
-			'flex w-full flex-col gap-4',
-			layout === 'center' ? 'items-center md:w-3/4 xl:w-2/3' : 'items-start md:w-1/2'
-		)}
-	>
-		<Tagline
-			{tagline}
-			data-directus={setAttr({
-				collection: 'block_hero',
-				item: id,
-				fields: 'tagline',
-				mode: 'popover'
-			})}
-		/>
+<svelte:head>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap"
+		rel="stylesheet"
+	/>
+</svelte:head>
 
-		{#if headline}
-			<Headline
-				{headline}
-				data-directus={setAttr({
-					collection: 'block_hero',
-					item: id,
-					fields: 'headline',
-					mode: 'popover'
-				})}
-			/>
-		{/if}
-		{#if description}
-			<BaseText
-				content={description}
-				data-directus={setAttr({
-					collection: 'block_hero',
-					item: id,
-					fields: 'description',
-					mode: 'popover'
-				})}
-			/>
-		{/if}
-		{#if button_group && button_group.buttons.length > 0}
-			<div
-				class={cn(alignment === 'center' && 'flex justify-center', 'mt-6')}
-				data-directus={setAttr({
-					collection: 'block_button_group',
-					item: button_group.id,
-					fields: 'buttons',
-					mode: 'modal'
-				})}
-			>
-				<ButtonGroup buttons={button_group.buttons} />
-			</div>
-		{/if}
-	</div>
+<section class="relative min-h-[min(85vh,720px)] w-full overflow-hidden">
 	{#if image}
 		<div
-			class={cn(
-				'relative w-full',
-				layout === 'center' ? 'h-[400px] md:w-3/4 xl:w-2/3' : 'h-[562px] md:w-1/2'
-			)}
+			class="absolute inset-0"
 			data-directus={setAttr({
 				collection: 'block_hero',
 				item: id,
@@ -113,12 +58,76 @@
 		>
 			<DirectusImage
 				uuid={image}
-				alt={tagline || headline || 'Hero Image'}
-				sizes={layout === 'center' ? '100vw' : '(max-width: 768px) 100vw, 50vw'}
-				class="object-contain"
+				alt={headline || 'Hero image'}
+				class="object-cover"
+				fill
+				sizes="100vw"
+				loading="eager"
 			/>
+			<div class="absolute inset-0 bg-amber-950/25 mix-blend-multiply"></div>
+			<div
+				class="absolute inset-0 bg-gradient-to-b from-amber-900/10 via-transparent to-black/50"
+			></div>
 		</div>
 	{/if}
-</section>
 
-<!-- <pre>{JSON.stringify(data, null, 2)}</pre> -->
+	<div class="absolute inset-x-0 bottom-0">
+		<svg
+			class="block h-12 w-full md:h-16"
+			viewBox="0 0 1440 64"
+			preserveAspectRatio="none"
+			aria-hidden="true"
+		>
+			<path
+				fill="rgb(30 30 30 / 0.92)"
+				d="M0,48 C360,64 540,8 720,32 C900,56 1080,40 1440,16 L1440,64 L0,64 Z"
+			/>
+		</svg>
+
+		<div class="bg-[rgb(30_30_30/0.92)] px-6 pb-10 pt-2 md:px-12 lg:px-16 lg:pb-12">
+			<div class="mx-auto max-w-7xl">
+				{#if headline}
+					<h1
+						class="font-['Kaushan_Script',cursive] text-4xl uppercase leading-none tracking-wide text-white md:text-5xl lg:text-6xl"
+						data-directus={setAttr({
+							collection: 'block_hero',
+							item: id,
+							fields: 'headline',
+							mode: 'popover'
+						})}
+					>
+						{headline}
+					</h1>
+				{/if}
+
+				{#if buttons.length > 0 && button_group}
+					<nav
+						class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white md:mt-6 md:gap-x-6 md:text-base"
+						data-directus={setAttr({
+							collection: 'block_button_group',
+							item: button_group.id,
+							fields: 'buttons',
+							mode: 'modal'
+						})}
+					>
+						{#each buttons as button (button.id)}
+							{@const href = getButtonHref(button)}
+							{#if href && button.label}
+								<a
+									{href}
+									class="text-white underline decoration-white/90 underline-offset-4 transition-opacity hover:text-white hover:opacity-80"
+								>
+									{button.label}
+								</a>
+							{:else if button.label}
+								<span class="underline decoration-white/90 underline-offset-4">
+									{button.label}
+								</span>
+							{/if}
+						{/each}
+					</nav>
+				{/if}
+			</div>
+		</div>
+	</div>
+</section>

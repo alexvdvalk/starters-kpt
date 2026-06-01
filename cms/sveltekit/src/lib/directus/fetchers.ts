@@ -73,6 +73,7 @@ const pageFields = [
 							]
 						}
 					],
+					social_posts: ['*', { item: ["*"] }],
 					block_hero: [
 						'id',
 						'tagline',

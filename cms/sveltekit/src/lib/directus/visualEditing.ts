@@ -18,9 +18,9 @@ export const setAttr = (options: ApplyOptions) => {
 };
 
 export const enableVisualEditing = () => {
-	if (browser && page.data.visualEditingEnabled) {
-		sessionStorage.setItem('visual-editing', 'true');
-	}
+	// if (browser && page.data.visualEditingEnabled) {
+	sessionStorage.setItem('visual-editing', 'true');
+	// }
 };
 
 export default setAttr;

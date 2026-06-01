@@ -10,6 +10,10 @@
 	import { ChevronDown, Menu } from '@lucide/svelte';
 	import * as Collapsible from '$lib/components/ui/collapsible';
 	import setAttr from '$lib/directus/visualEditing';
+	import { getHeaderPills } from '$lib/lush/lush.remote';
+	import type { NavigationItem } from '$lib/types/directus-schema';
+	import { apply } from '@directus/visual-editing';
+	import { invalidateAll } from '$app/navigation';
 
 	const globals = $derived(page.data.globals);
 	const navigation = $derived(page.data.headerNavigation);
@@ -20,9 +24,21 @@
 	const darkLogoUrl = $derived(
 		globals?.logo_dark_mode ? `${directusURL}/assets/${globals.logo_dark_mode}` : ''
 	);
+	const headerPills = $derived(await getHeaderPills());
+	const headerPillItems = $derived(
+		(headerPills?.items ?? []).filter(
+			(item) => typeof item === 'object' && item !== null && 'id' in item
+		) as NavigationItem[]
+	);
+
+	function pillHref(item: NavigationItem): string {
+		const page = item.page;
+		if (typeof page === 'object' && page?.permalink) return page.permalink;
+		return item.url || '#';
+	}
 </script>
 
-<header class="sticky top-0 z-[60] w-full bg-background font-heading text-foreground">
+<header class="sticky top-0 z-50 w-full bg-background font-heading text-foreground">
 	<Container class="flex items-center justify-between p-4">
 		<a href="/" class="flex-shrink-0">
 			<img
@@ -149,5 +165,25 @@
 
 			<LightSwitch />
 		</nav>
+	</Container>
+
+	<Container class="scrollbar-hide overflow-x-auto text-nowrap pb-1">
+		<div
+			class="flex flex-row gap-2"
+			data-directus={setAttr({
+				collection: 'navigation',
+				item: 'header-pills',
+				fields: ['items'],
+				mode: 'modal'
+			})}
+		>
+			{#each headerPillItems as item (item.id)}
+				<div class="mb-1 inline-block rounded-full border p-2">
+					<a href={pillHref(item)} class="text-sm font-medium hover:underline">
+						{item.title}
+					</a>
+				</div>
+			{/each}
+		</div>
 	</Container>
 </header>

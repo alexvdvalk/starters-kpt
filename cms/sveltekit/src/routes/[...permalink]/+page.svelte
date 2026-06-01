@@ -8,6 +8,8 @@
 
 	let { data } = $props();
 
+	$inspect('page data', data);
+
 	const blocks: PageBlock[] = $derived.by(() => {
 		if (!data.blocks) return [];
 		return data.blocks.filter(

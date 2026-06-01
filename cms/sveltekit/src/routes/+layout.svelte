@@ -10,6 +10,7 @@
 	import { afterNavigate, invalidateAll } from '$app/navigation';
 	import { enableVisualEditing } from '$lib/directus/visualEditing';
 	import { apply } from '@directus/visual-editing';
+	import TopBanner from '$lib/lush/top-banner.svelte';
 
 	let { children, data } = $props();
 
@@ -23,6 +24,16 @@
 	const accentColor = $derived(data.globals?.accent_color || '#6644ff');
 
 	enableVisualEditing();
+
+	$effect(() => {
+		console.log('Applying visual editing');
+		apply({
+			directusUrl: PUBLIC_DIRECTUS_URL,
+			onSaved: async () => {
+				await invalidateAll();
+			}
+		});
+	});
 
 	afterNavigate(async () => {
 		// First apply: all [data-directus] elements get overlays
@@ -52,9 +63,11 @@
 	<meta name="description" content={siteDescription} />
 	<link rel="icon" href={faviconURL} />
 	{@html `<style>:root{ --accent-color: ${accentColor} !important }</style>`}
+	<script async src="//www.instagram.com/embed.js"></script>
 </svelte:head>
 
 <ModeWatcher />
+<TopBanner />
 <NavigationBar />
 <main class="flex-grow">{@render children()}</main>
 <Footer />

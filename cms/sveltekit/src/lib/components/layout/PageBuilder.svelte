@@ -18,9 +18,15 @@
 </script>
 
 {#each validBlocks as block (block.id)}
-	<div class="py-16" data-background={block.background}>
-		<Container>
+	{#if block.collection === 'block_hero'}
+		<div data-background={block.background}>
 			<BaseBlock {block} />
-		</Container>
-	</div>
+		</div>
+	{:else}
+		<div class="py-16" data-background={block.background}>
+			<Container>
+				<BaseBlock {block} />
+			</Container>
+		</div>
+	{/if}
 {/each}

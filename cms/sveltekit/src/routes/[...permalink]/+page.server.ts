@@ -11,10 +11,14 @@ export const load = (async (event) => {
 	// Live preview adds version = main which is not required when fetching the main version.
 	version = version !== 'main' ? version : undefined;
 
+	const permalink = "/" + event.params.permalink || '/';
+
+	console.log('permalinkkkk', permalink);
+
 	try {
 		let pageId = id;
 		if (version && !pageId) {
-			const foundPageId = await getPageIdByPermalink(event.url.pathname, token);
+			const foundPageId = await getPageIdByPermalink(permalink, token);
 			pageId = foundPageId || '';
 		}
 
@@ -22,7 +26,7 @@ export const load = (async (event) => {
 		if (pageId && version) {
 			data = await fetchPageDataById(pageId, version, token);
 		} else {
-			data = await fetchPageData(event.url.pathname, 1, token, preview);
+			data = await fetchPageData(permalink, 1, token, preview);
 		}
 
 		return data;

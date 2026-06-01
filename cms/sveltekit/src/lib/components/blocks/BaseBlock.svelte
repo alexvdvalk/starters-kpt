@@ -5,6 +5,7 @@
 	import Pricing from '$lib/components/blocks/Pricing.svelte';
 	import Posts from '$lib/components/blocks/Posts.svelte';
 	import Form from '$lib/components/blocks/Form.svelte';
+	import SocialPosts from '$lib/components/blocks/SocialPosts.svelte';
 	interface BaseBlockProps {
 		block: {
 			collection: string;
@@ -21,7 +22,8 @@
 		block_gallery: Gallery,
 		block_pricing: Pricing,
 		block_posts: Posts,
-		block_form: Form
+		block_form: Form,
+		social_posts: SocialPosts
 	} as const;
 
 	const Component = $derived(components[block.collection as keyof typeof components]);
