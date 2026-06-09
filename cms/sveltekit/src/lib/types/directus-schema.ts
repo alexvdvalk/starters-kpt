@@ -220,6 +220,12 @@ export interface BlockRichtext {
 	user_updated?: DirectusUser | string | null;
 }
 
+export interface ContentType {
+	/** @primaryKey */
+	id: string;
+	type?: string | null;
+}
+
 export interface Country {
 	/** @primaryKey */
 	id: string;
@@ -496,8 +502,8 @@ export interface Research {
 	title?: string | null;
 	read_time?: number | null;
 	content?: ResearchContent[] | string[];
-	countries?: ResearchCountry[] | string[];
 	authors?: ResearchDirectusUser[] | string[];
+	countries?: ResearchCountry[] | string[];
 }
 
 export interface ResearchContent {
@@ -1029,6 +1035,7 @@ export interface Schema {
 	block_pricing_cards: BlockPricingCard[];
 	block_quote: BlockQuote[];
 	block_richtext: BlockRichtext[];
+	content_types: ContentType[];
 	countries: Country[];
 	form_fields: FormField[];
 	forms: Form[];
@@ -1090,6 +1097,7 @@ export enum CollectionNames {
 	block_pricing_cards = 'block_pricing_cards',
 	block_quote = 'block_quote',
 	block_richtext = 'block_richtext',
+	content_types = 'content_types',
 	countries = 'countries',
 	form_fields = 'form_fields',
 	forms = 'forms',
