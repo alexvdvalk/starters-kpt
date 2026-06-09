@@ -10,6 +10,7 @@
 	import { afterNavigate, invalidateAll } from '$app/navigation';
 	import { enableVisualEditing } from '$lib/directus/visualEditing';
 	import { apply } from '@directus/visual-editing';
+	import { onMount } from 'svelte';
 
 	let { children, data } = $props();
 
@@ -24,7 +25,7 @@
 
 	enableVisualEditing();
 
-	afterNavigate(async () => {
+	const applyVisualEditing = async () => {
 		// First apply: all [data-directus] elements get overlays
 		await apply({
 			directusUrl: PUBLIC_DIRECTUS_URL,
@@ -44,6 +45,13 @@
 				}
 			});
 		}
+	};
+
+	onMount(async () => {
+		await applyVisualEditing();
+	});
+	afterNavigate(async () => {
+		applyVisualEditing();
 	});
 </script>
 
