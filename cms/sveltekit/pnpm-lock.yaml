@@ -16,8 +16,8 @@ importers:
         specifier: 20.0.3
         version: 20.0.3
       '@directus/visual-editing':
-        specifier: 2.0.0
-        version: 2.0.0
+        specifier: 2.0.1
+        version: 2.0.1
       '@lucide/svelte':
         specifier: 0.525.0
         version: 0.525.0(svelte@5.55.1(@typescript-eslint/types@8.40.0))
@@ -46,7 +46,7 @@ importers:
         specifier: 8.1.0
         version: 8.1.0
       yaml:
-        specifier: ^2.9.0
+        specifier: 2.9.0
         version: 2.9.0
       zod:
         specifier: 3.25.76
@@ -172,9 +172,8 @@ packages:
     resolution: {integrity: sha512-PFTYx8QxYi36L9zjOVldwZ88Iln9pBGtEamEjLGFuYqy1jk5jKJ7qA7827KfeZJkz3EtNNZM6J605I7s/ayD2g==}
     engines: {node: '>=22'}
 
-  '@directus/visual-editing@2.0.0':
-    resolution: {integrity: sha512-cPcMEPiFVdVO6KeC3OcuZPRoiYHxeATBJSflbewhcwGuG0Qze6ybKL+WWtCgV+mS4DCFbPd/7+ctQPu/JL60RQ==}
-    engines: {node: '>=22.12.0'}
+  '@directus/visual-editing@2.0.1':
+    resolution: {integrity: sha512-pCVcG3uhqlTInUxw3MrEjgwD6GVPIPGf2KeZDb0DuPBnJG5fGcB+FSDalooAwv0vCz4gT8oUShseR7iSkxLPgw==}
 
   '@emnapi/core@1.9.2':
     resolution: {integrity: sha512-UC+ZhH3XtczQYfOlu3lNEkdW/p4dsJ1r/bP7H8+rhao3TTTMO1ATq/4DdIi23XuGoFY+Cz0JmCbdVl0hz9jZcA==}
@@ -2502,7 +2501,7 @@ snapshots:
 
   '@directus/sdk@20.0.3': {}
 
-  '@directus/visual-editing@2.0.0':
+  '@directus/visual-editing@2.0.1':
     dependencies:
       '@reach/observe-rect': 1.2.0
 
