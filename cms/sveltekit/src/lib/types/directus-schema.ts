@@ -500,10 +500,19 @@ export interface Research {
 	slug?: string | null;
 	publication_date?: string | null;
 	title?: string | null;
+	summary?: string | null;
 	read_time?: number | null;
 	content?: ResearchContent[] | string[];
 	authors?: ResearchDirectusUser[] | string[];
 	countries?: ResearchCountry[] | string[];
+	tags?: ResearchContentType[] | string[];
+}
+
+export interface ResearchContentType {
+	/** @primaryKey */
+	id: number;
+	research_id?: Research | string | null;
+	content_types_id?: ContentType | string | null;
 }
 
 export interface ResearchContent {

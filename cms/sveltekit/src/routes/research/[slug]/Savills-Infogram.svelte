@@ -1,4 +1,5 @@
 <script lang="ts">
+	import setAttr from '$lib/directus/visualEditing';
 	import type { Infogram } from '$lib/types/directus-schema';
 
 	interface Props {
@@ -9,7 +10,15 @@
 </script>
 
 {#if data.embedCode}
-	<div class="savills-infogram w-full overflow-hidden">
+	<div
+		class="savills-infogram w-full overflow-hidden"
+		data-directus={setAttr({
+			collection: 'infograms',
+			item: data.projectId,
+			fields: 'embedCode',
+			mode: 'drawer'
+		})}
+	>
 		{@html data.embedCode}
 	</div>
 {/if}

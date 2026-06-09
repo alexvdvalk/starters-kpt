@@ -1,5 +1,4 @@
 import { browser } from '$app/environment';
-import { page } from '$app/state';
 import { setAttr as basesetAttr } from '@directus/visual-editing';
 
 interface ApplyOptions {

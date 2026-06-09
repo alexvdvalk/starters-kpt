@@ -62,9 +62,10 @@ export const getResearchList = query(listFiltersSchema.optional(), async (filter
 					'id',
 					'slug',
 					'title',
+					'summary',
 					'read_time',
 					'publication_date',
-					{ hero: ['headline', 'tagline', 'image'] }
+					{ hero: ['id', 'headline', 'tagline', 'image'] }
 				],
 				sort: ['-publication_date', '-date_created']
 			})
@@ -81,9 +82,11 @@ export const getResearch = query(z.string(), async (slug) => {
 				'slug',
 				'date_created',
 				'title',
+				'summary',
 				'read_time',
 				'publication_date',
 				{ hero: ['*'] },
+				{ tags: [{ content_types_id: ['id', 'type'] }] },
 				{
 					authors: [
 						{

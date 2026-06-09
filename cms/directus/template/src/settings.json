@@ -271,6 +271,12 @@
     },
     {
       "url": "http://localhost:3000/blog?visual-editing=true"
+    },
+    {
+      "url": "http://localhost:3000/research?visual-editing=true"
+    },
+    {
+      "url": "http://localhost:3000/research/{{slug}}?visual-editing=true"
     }
   ],
   "accepted_terms": true,
