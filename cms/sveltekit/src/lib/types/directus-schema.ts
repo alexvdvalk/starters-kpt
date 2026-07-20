@@ -138,6 +138,57 @@ export interface BlockHero {
 	user_updated?: DirectusUser | string | null;
 }
 
+export interface Product {
+	/** @primaryKey */
+	id: string;
+	status?: 'published' | 'in_review' | 'draft' | 'archived' | null;
+	sort?: number | null;
+	/** @description Product name @required */
+	title: string;
+	/** @description URL slug for product pages */
+	slug?: string | null;
+	/** @description Unique stock keeping unit @required */
+	sku: string;
+	/** @description Brief excerpt for cards and listings */
+	short_description?: string | null;
+	/** @description Full product description */
+	description?: string | null;
+	/** @description Featured product image */
+	image?: DirectusFile | string | null;
+	published_at?: string | null;
+	/** @description Base price */
+	price?: number | null;
+	/** @description Original price for sale display */
+	compare_at_price?: number | null;
+	currency?: 'USD' | 'EUR' | 'GBP' | null;
+	/** @description Units in stock */
+	stock_quantity?: number | null;
+	/** @description Allow purchases when out of stock */
+	allow_backorder?: boolean | null;
+	/** @description Highlight on storefront */
+	featured?: boolean | null;
+	seo?: Record<string, unknown> | null;
+	date_created?: string | null;
+	user_created?: DirectusUser | string | null;
+	date_updated?: string | null;
+	user_updated?: DirectusUser | string | null;
+}
+
+export interface BlockFeaturedProduct {
+	/** @primaryKey */
+	id: string;
+	/** @description Smaller copy shown above the headline to label a section or add extra context. */
+	tagline?: string | null;
+	/** @description Larger main headline for this page section. */
+	headline?: string | null;
+	/** @description Select the product to feature in this block. @required */
+	featured_product: Product | string;
+	date_created?: string | null;
+	user_created?: DirectusUser | string | null;
+	date_updated?: string | null;
+	user_updated?: DirectusUser | string | null;
+}
+
 export interface BlockPost {
 	/** @primaryKey */
 	id: string;
@@ -402,6 +453,7 @@ export interface PageBlock {
 		| BlockPost
 		| BlockGallery
 		| BlockPricing
+		| BlockFeaturedProduct
 		| string
 		| null;
 	/** @description The collection (type of block). */
@@ -1030,6 +1082,8 @@ export interface Schema {
 	block_pricing: BlockPricing[];
 	block_pricing_cards: BlockPricingCard[];
 	block_richtext: BlockRichtext[];
+	block_featured_product: BlockFeaturedProduct[];
+	products: Product[];
 	form_fields: FormField[];
 	forms: Form[];
 	form_submissions: FormSubmission[];
@@ -1084,6 +1138,8 @@ export enum CollectionNames {
 	block_pricing = 'block_pricing',
 	block_pricing_cards = 'block_pricing_cards',
 	block_richtext = 'block_richtext',
+	block_featured_product = 'block_featured_product',
+	products = 'products',
 	form_fields = 'form_fields',
 	forms = 'forms',
 	form_submissions = 'form_submissions',

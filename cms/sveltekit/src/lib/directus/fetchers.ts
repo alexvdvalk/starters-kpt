@@ -128,6 +128,25 @@ const pageFields = [
 								}
 							]
 						}
+					],
+					block_featured_product: [
+						'id',
+						'tagline',
+						'headline',
+						{
+							featured_product: [
+								'id',
+								'title',
+								'slug',
+								'sku',
+								'short_description',
+								'image',
+								'price',
+								'compare_at_price',
+								'currency',
+								'status'
+							]
+						}
 					]
 				}
 			}
