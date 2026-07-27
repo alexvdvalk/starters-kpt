@@ -1,42 +1,5 @@
 [
   {
-    "id": "1c09c3a4-2750-4a01-94fd-c0d91fe35870",
-    "bundle": null,
-    "meta": {
-      "enabled": true,
-      "id": "1c09c3a4-2750-4a01-94fd-c0d91fe35870",
-      "folder": "467d87ba-5246-41b7-be33-2bd0aa9c6c5e",
-      "source": "registry",
-      "bundle": null
-    },
-    "schema": {
-      "path": "/directus/node_modules/.directus/extensions/.registry/467d87ba-5246-41b7-be33-2bd0aa9c6c5e",
-      "name": "@directus-labs/ai-image-generation-operation",
-      "version": "1.0.1",
-      "type": "operation",
-      "entrypoint": {
-        "app": "dist/app.js",
-        "api": "dist/api.js"
-      },
-      "host": "^10.10.0",
-      "sandbox": {
-        "enabled": true,
-        "requestedScopes": {
-          "request": {
-            "urls": [
-              "https://api.openai.com/v1/**"
-            ],
-            "methods": [
-              "POST"
-            ]
-          },
-          "log": {}
-        }
-      },
-      "local": true
-    }
-  },
-  {
     "id": "2d64a791-0274-441b-88d3-70675fb29335",
     "bundle": null,
     "meta": {
@@ -89,7 +52,7 @@
     "schema": {
       "path": "/directus/node_modules/.directus/extensions/.registry/932c6373-4be9-4902-9deb-f147778b3cfd",
       "name": "@directus-labs/inline-repeater-interface",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "type": "interface",
       "entrypoint": "dist/index.js",
       "host": "^10.0.0 || ^11.0.0",
@@ -109,7 +72,7 @@
     "schema": {
       "path": "/directus/node_modules/.directus/extensions/.registry/056a27cf-3806-4bc6-b4bb-f7362851634d",
       "name": "@directus-labs/seo-plugin",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "type": "bundle",
       "entrypoint": {
         "app": "dist/app.js",
@@ -126,67 +89,6 @@
         }
       ],
       "host": "^10.10.0",
-      "local": true
-    }
-  },
-  {
-    "id": "8a827d6a-f820-4814-8803-9bcf398282d4",
-    "bundle": null,
-    "meta": {
-      "enabled": true,
-      "id": "8a827d6a-f820-4814-8803-9bcf398282d4",
-      "folder": "9bde3cf6-c3bd-4bbf-befe-e65294d4b632",
-      "source": "registry",
-      "bundle": null
-    },
-    "schema": {
-      "path": "/directus/node_modules/.directus/extensions/.registry/9bde3cf6-c3bd-4bbf-befe-e65294d4b632",
-      "name": "directus-extension-wpslug-interface",
-      "version": "1.1.0",
-      "type": "interface",
-      "entrypoint": "dist/index.js",
-      "host": "^v9.9.0",
-      "local": true
-    }
-  },
-  {
-    "id": "8c20b301-38aa-48a7-99c4-3142338da1b2",
-    "bundle": null,
-    "meta": {
-      "enabled": true,
-      "id": "8c20b301-38aa-48a7-99c4-3142338da1b2",
-      "folder": "cc0eacb9-614c-48b5-9853-986f5cc25bd8",
-      "source": "registry",
-      "bundle": null
-    },
-    "schema": {
-      "path": "/directus/node_modules/.directus/extensions/.registry/cc0eacb9-614c-48b5-9853-986f5cc25bd8",
-      "name": "@directus-labs/ai-writer-operation",
-      "version": "1.4.2",
-      "type": "operation",
-      "entrypoint": {
-        "app": "dist/app.js",
-        "api": "dist/api.js"
-      },
-      "host": "^10.0.0 || ^11.0.0",
-      "sandbox": {
-        "enabled": true,
-        "requestedScopes": {
-          "request": {
-            "urls": [
-              "https://api.openai.com/v1/**",
-              "https://api.anthropic.com/v1/**",
-              "https://api.replicate.com/v1/**"
-            ],
-            "methods": [
-              "POST",
-              "GET"
-            ]
-          },
-          "log": {},
-          "sleep": {}
-        }
-      },
       "local": true
     }
   },
@@ -286,41 +188,6 @@
     }
   },
   {
-    "id": "c53d1496-ab3b-4a23-9b0c-9fb8ce85800f",
-    "bundle": null,
-    "meta": {
-      "enabled": true,
-      "id": "c53d1496-ab3b-4a23-9b0c-9fb8ce85800f",
-      "folder": "b5913ec2-e23c-47d7-ba58-d359334d75f4",
-      "source": "registry",
-      "bundle": null
-    },
-    "schema": {
-      "path": "/directus/node_modules/.directus/extensions/.registry/b5913ec2-e23c-47d7-ba58-d359334d75f4",
-      "name": "@directus-labs/command-palette-module",
-      "version": "1.1.0",
-      "type": "module",
-      "entrypoint": "dist/index.js",
-      "host": "^11.0.0",
-      "local": true
-    }
-  },
-  {
-    "id": "0fe9b997-3aac-4fbf-8d36-fea91ddb883f",
-    "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5",
-    "meta": {
-      "enabled": true,
-      "id": "0fe9b997-3aac-4fbf-8d36-fea91ddb883f",
-      "folder": "image-uuid-interface",
-      "source": "registry",
-      "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5"
-    },
-    "schema": {
-      "name": "image-uuid-interface",
-      "type": "interface"
-    }
-  },
-  {
     "id": "3b327243-154b-4040-8cc6-284bff1e61ff",
     "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5",
     "meta": {
@@ -347,21 +214,6 @@
     },
     "schema": {
       "name": "seo-interface",
-      "type": "interface"
-    }
-  },
-  {
-    "id": "cfe77abd-a824-4930-a113-b77d458e786b",
-    "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5",
-    "meta": {
-      "enabled": true,
-      "id": "cfe77abd-a824-4930-a113-b77d458e786b",
-      "folder": "checkbox-cards-interface",
-      "source": "registry",
-      "bundle": "af053cdb-242e-4142-a053-e3e23d7658e5"
-    },
-    "schema": {
-      "name": "checkbox-cards-interface",
       "type": "interface"
     }
   },

@@ -8,7 +8,7 @@
     "status": "in_review",
     "title": "Essential Tips for Keeping Your Bunny Looking and Feeling Their Best",
     "description": "Rabbit grooming, encompassing brushing, nail trimming, ear cleaning, dental care, and spot cleaning, is vital for your bunny's health, appearance, and well-being.",
-    "author": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0",
+    "author": "9a105323-5eec-48d4-8a79-4681fdc94276",
     "published_at": null,
     "seo": {
       "title": "Essential Tips for Keeping Your Bunny Feeling Their Best",
@@ -32,7 +32,7 @@
     "status": "published",
     "title": "Why Steampunk Rabbits Are The Future of Work",
     "description": "This post discusses how steampunk rabbits could be the future of work, highlighting their efficiency, multi-talented nature, and ability to bring charm to the workplace.",
-    "author": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0",
+    "author": "9a105323-5eec-48d4-8a79-4681fdc94276",
     "published_at": "2024-09-01T16:00:00.000Z",
     "seo": {
       "title": "Why Steampunk Rabbits Are The Future of Work",
@@ -53,7 +53,7 @@
     "status": "published",
     "title": "How To Become A Very Productive Rabbit",
     "description": "In this blog post, we will look at some simple tips and tricks that you can adopt to become a very productive rabbit.",
-    "author": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0",
+    "author": "9a105323-5eec-48d4-8a79-4681fdc94276",
     "published_at": "2024-07-01T16:00:00.000Z",
     "seo": {
       "title": "How To Become A Very Productive Rabbit",
@@ -74,7 +74,7 @@
     "status": "published",
     "title": "Rabbit Facts That Will Blow Your Mind me",
     "description": "These interesting facts about rabbits make them fascinating creatures that are worth learning more about.",
-    "author": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0",
+    "author": "9a105323-5eec-48d4-8a79-4681fdc94276",
     "published_at": "2024-06-01T16:00:00.000Z",
     "seo": {
       "title": "Eight Rabbit Facts That Will Blow Your Mind",
@@ -84,7 +84,7 @@
     "date_created": "2025-05-07T00:52:54.188Z",
     "user_created": null,
     "date_updated": "2025-05-07T17:27:40.774Z",
-    "user_updated": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0"
+    "user_updated": null
   },
   {
     "content": "<p>Ahoy, ye digital corsairs! Have ye ever wondered what tools web developers be usin' on their sleek Macs to keep the seas of code navigable? Well, hoist the mainsail and buckle yer swashbuckling selves, for I be sharin' the secret treasures that make a Mac a true vessel of productivity on these here digital seas.</p>\n<h2>1. Visual Studio Code</h2>\n<p>First in the treasure chest be <strong>Visual Studio Code</strong>, the trusty compass for many a developer. This mighty editor be free, open-source, and oh-so-customizable. With extensions as plentiful as the fish in the sea, VS Code helps yer code run smoother than a schooner in a gentle breeze.</p>\n<h2>2. iTerm2</h2>\n<p>When it be time to navigate through the terminal, <strong>iTerm2</strong> be the anchor ye need. This advanced terminal emulator gives ye multiple panes, session restoration, and a wealth of shortcuts that&rsquo;ll make yer command-line navigations swift as a gull in flight.</p>\n<h2>3. Homebrew</h2>\n<p><strong>Homebrew</strong> be the package manager that every Mac-developer swears by. It makes installing and managing software as easy as pie, with a simple command: <code>brew install</code>. Whether ye be needin' a database or a new programming language, Homebrew be the quartermaster providin' the goods.</p>\n<h2>4. Alfred</h2>\n<p>Meet <strong>Alfred</strong>, yer first mate when it comes to magic productivity. This mighty app launcher and workflow automator allows ye to control yer Mac with but a flick of the wrist. Custom workflows and powerful searches make sure Alfred steers ye quickly to any file or task.</p>\n<h2>5. Postman</h2>\n<p>If ye be workin' on APIs, <strong>Postman</strong> be the ultimate tool in yer treasure trove. It helps ye test, develop, and document yer APIs with ease. No more sendin' messages in bottles; Postman be the efficient way to communicate with yer backend services.</p>\n<h2>6. Magnet</h2>\n<p>To keep yer ship&rsquo;s deck clean and tidy, <strong>Magnet</strong> be the window management tool ye need. With simple drag-and-snap functionalities, Magnet arranges all yer open windows and applications in a manner that keeps yer workspace shipshape.</p>\n<h2>7. Slack</h2>\n<p>And of course, no seafaring squad be complete without <strong>Slack</strong>. This communication tool keeps the crew in constant contact, sharing semaphore signals across projects. Integrations with other tools make Slack a veritable crow&rsquo;s nest, keepin' ye alert to all happenings aboard the ship.</p>\n<p>So there ye have it, mateys! Equip yerselves with these fine tools and set sail toward greater productivity. The digital seas be vast and fraught with peril, but with these treasures on yer side, ye&rsquo;ll be ready to chart any course. Arrr!</p>",
@@ -95,7 +95,7 @@
     "status": "draft",
     "title": "A Pirate's Guide to Productivity: Web Developers' Favorite Tools on Macs",
     "description": "Ahoy, matey! Discover the top productivity tools web developers be usein' on their trusty Macs. Set sail for smoother workflows and greater bounty!",
-    "author": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0",
+    "author": "9a105323-5eec-48d4-8a79-4681fdc94276",
     "published_at": null,
     "seo": {
       "title": "A Pirate's Guide to Productivity: Developers' Tools on Macs",
@@ -115,7 +115,7 @@
     "status": "draft",
     "title": "The Perks of Going Headless: Why You Should Consider a Headless CMS",
     "description": "Discover why a headless CMS might be the right choice for your business.",
-    "author": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0",
+    "author": "9a105323-5eec-48d4-8a79-4681fdc94276",
     "published_at": null,
     "seo": {
       "title": "The Perks of Going Headless: Why You Should Consider a Headless CMS",

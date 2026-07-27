@@ -49,7 +49,7 @@
     "date_created": "2025-05-07T00:57:32.082Z",
     "user_created": null,
     "date_updated": "2025-05-09T18:16:12.798Z",
-    "user_updated": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0"
+    "user_updated": null
   },
   {
     "id": "2b017efb-ce7c-4b90-9f59-a39236ffe571",
@@ -88,7 +88,7 @@
     "date_created": "2025-05-07T00:57:32.082Z",
     "user_created": null,
     "date_updated": "2025-05-09T18:16:12.804Z",
-    "user_updated": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0"
+    "user_updated": null
   },
   {
     "id": "2d9abe8f-a7ad-480d-8fc7-603c712e2f40",
@@ -101,7 +101,7 @@
     "date_created": "2025-05-07T00:57:32.082Z",
     "user_created": null,
     "date_updated": "2025-05-09T18:16:12.809Z",
-    "user_updated": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0"
+    "user_updated": null
   },
   {
     "id": "529e6408-7372-4195-b82d-e444c06ac492",
@@ -114,7 +114,7 @@
     "date_created": "2025-05-07T00:57:32.082Z",
     "user_created": null,
     "date_updated": "2025-05-09T18:16:12.818Z",
-    "user_updated": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0"
+    "user_updated": null
   },
   {
     "id": "39d02b18-18d2-4c29-9268-038f72ea05fe",
@@ -127,6 +127,6 @@
     "date_created": "2025-05-07T00:57:32.082Z",
     "user_created": null,
     "date_updated": "2025-05-09T18:16:12.823Z",
-    "user_updated": "d56956bf-6ed0-465e-bb4a-ec9bde65c5f0"
+    "user_updated": null
   }
 ]

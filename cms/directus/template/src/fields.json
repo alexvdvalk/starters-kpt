@@ -26,7 +26,9 @@
     "meta": {
       "collection": "ai_prompts",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -298,7 +300,9 @@
     "meta": {
       "collection": "ai_prompts",
       "field": "messages",
-      "special": ["cast-json"],
+      "special": [
+        "cast-json"
+      ],
       "interface": "inline-repeater-interface",
       "options": {
         "fields": [
@@ -455,7 +459,9 @@
     "meta": {
       "collection": "ai_prompts",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -502,7 +508,9 @@
     "meta": {
       "collection": "ai_prompts",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -549,7 +557,9 @@
     "meta": {
       "collection": "ai_prompts",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -596,7 +606,9 @@
     "meta": {
       "collection": "ai_prompts",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -643,7 +655,9 @@
     "meta": {
       "collection": "block_button",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -815,7 +829,9 @@
     "meta": {
       "collection": "block_button",
       "field": "page",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{title}} - {{permalink}}"
@@ -880,7 +896,9 @@
     "meta": {
       "collection": "block_button",
       "field": "post",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{title}} - {{slug}}"
@@ -1176,7 +1194,9 @@
     "meta": {
       "collection": "block_button",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -1223,7 +1243,9 @@
     "meta": {
       "collection": "block_button",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -1270,7 +1292,9 @@
     "meta": {
       "collection": "block_button",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -1317,7 +1341,9 @@
     "meta": {
       "collection": "block_button",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -1364,7 +1390,9 @@
     "meta": {
       "collection": "block_button_group",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -1454,7 +1482,9 @@
     "meta": {
       "collection": "block_button_group",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -1501,7 +1531,9 @@
     "meta": {
       "collection": "block_button_group",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -1548,7 +1580,9 @@
     "meta": {
       "collection": "block_button_group",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -1595,7 +1629,9 @@
     "meta": {
       "collection": "block_button_group",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -1642,7 +1678,9 @@
     "meta": {
       "collection": "block_form",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -1687,7 +1725,9 @@
     "meta": {
       "collection": "block_form",
       "field": "form",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": null,
       "display": null,
@@ -1833,7 +1873,9 @@
     "meta": {
       "collection": "block_form",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -1880,7 +1922,9 @@
     "meta": {
       "collection": "block_form",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -1927,7 +1971,9 @@
     "meta": {
       "collection": "block_form",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -1974,7 +2020,9 @@
     "meta": {
       "collection": "block_form",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -2024,7 +2072,10 @@
       "special": null,
       "interface": "input",
       "options": {
-        "toolbar": ["italic", "removeformat"]
+        "toolbar": [
+          "italic",
+          "removeformat"
+        ]
       },
       "display": null,
       "display_options": null,
@@ -2068,7 +2119,9 @@
     "meta": {
       "collection": "block_gallery",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -2158,7 +2211,9 @@
     "meta": {
       "collection": "block_gallery",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -2205,7 +2260,9 @@
     "meta": {
       "collection": "block_gallery",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -2252,7 +2309,9 @@
     "meta": {
       "collection": "block_gallery",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -2299,7 +2358,9 @@
     "meta": {
       "collection": "block_gallery",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -2346,7 +2407,9 @@
     "meta": {
       "collection": "block_gallery_items",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -2526,7 +2589,9 @@
     "meta": {
       "collection": "block_gallery_items",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -2573,7 +2638,9 @@
     "meta": {
       "collection": "block_gallery_items",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -2620,7 +2687,9 @@
     "meta": {
       "collection": "block_gallery_items",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -2667,7 +2736,9 @@
     "meta": {
       "collection": "block_gallery_items",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -2772,7 +2843,9 @@
     "meta": {
       "collection": "block_hero",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -2817,7 +2890,9 @@
     "meta": {
       "collection": "block_hero",
       "field": "image",
-      "special": ["file"],
+      "special": [
+        "file"
+      ],
       "interface": "file-image",
       "options": {
         "crop": false,
@@ -2865,7 +2940,9 @@
     "meta": {
       "collection": "block_hero",
       "field": "button_group",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{buttons.label}}",
@@ -3098,7 +3175,9 @@
     "meta": {
       "collection": "block_hero",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -3145,7 +3224,9 @@
     "meta": {
       "collection": "block_hero",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -3192,7 +3273,9 @@
     "meta": {
       "collection": "block_hero",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -3239,7 +3322,9 @@
     "meta": {
       "collection": "block_hero",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -3286,7 +3371,9 @@
     "meta": {
       "collection": "block_posts",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -3529,7 +3616,9 @@
     "meta": {
       "collection": "block_posts",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -3576,7 +3665,9 @@
     "meta": {
       "collection": "block_posts",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -3623,7 +3714,9 @@
     "meta": {
       "collection": "block_posts",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -3670,7 +3763,9 @@
     "meta": {
       "collection": "block_posts",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -3717,7 +3812,9 @@
     "meta": {
       "collection": "block_pricing",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -3863,7 +3960,9 @@
     "meta": {
       "collection": "block_pricing",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -3910,7 +4009,9 @@
     "meta": {
       "collection": "block_pricing",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -3957,7 +4058,9 @@
     "meta": {
       "collection": "block_pricing",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -4004,7 +4107,9 @@
     "meta": {
       "collection": "block_pricing",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -4051,7 +4156,9 @@
     "meta": {
       "collection": "block_pricing_cards",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -4284,7 +4391,9 @@
     "meta": {
       "collection": "block_pricing_cards",
       "field": "features",
-      "special": ["cast-json"],
+      "special": [
+        "cast-json"
+      ],
       "interface": "simple-list",
       "options": {
         "limit": 10
@@ -4331,7 +4440,9 @@
     "meta": {
       "collection": "block_pricing_cards",
       "field": "button",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "createRelatedItem": "always",
@@ -4431,7 +4542,9 @@
     "meta": {
       "collection": "block_pricing_cards",
       "field": "is_highlighted",
-      "special": ["cast-boolean"],
+      "special": [
+        "cast-boolean"
+      ],
       "interface": "boolean",
       "options": {
         "label": "Highlighted"
@@ -4523,7 +4636,9 @@
     "meta": {
       "collection": "block_pricing_cards",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -4570,7 +4685,9 @@
     "meta": {
       "collection": "block_pricing_cards",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -4617,7 +4734,9 @@
     "meta": {
       "collection": "block_pricing_cards",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -4664,7 +4783,9 @@
     "meta": {
       "collection": "block_pricing_cards",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -4804,7 +4925,9 @@
     "meta": {
       "collection": "block_richtext",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -4950,7 +5073,9 @@
     "meta": {
       "collection": "block_richtext",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -4997,7 +5122,9 @@
     "meta": {
       "collection": "block_richtext",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -5044,7 +5171,9 @@
     "meta": {
       "collection": "block_richtext",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -5091,7 +5220,9 @@
     "meta": {
       "collection": "block_richtext",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -5104,51 +5235,6 @@
       "width": "half",
       "translations": null,
       "note": null,
-      "conditions": null,
-      "required": false,
-      "group": null,
-      "validation": null,
-      "validation_message": null
-    }
-  },
-  {
-    "collection": "directus_settings",
-    "field": "command_palette_settings",
-    "type": "json",
-    "schema": {
-      "name": "command_palette_settings",
-      "table": "directus_settings",
-      "data_type": "json",
-      "default_value": {},
-      "generation_expression": null,
-      "max_length": null,
-      "numeric_precision": null,
-      "numeric_scale": null,
-      "is_generated": false,
-      "is_nullable": true,
-      "is_unique": false,
-      "is_indexed": false,
-      "is_primary_key": false,
-      "has_auto_increment": false,
-      "foreign_key_schema": null,
-      "foreign_key_table": null,
-      "foreign_key_column": null,
-      "comment": null
-    },
-    "meta": {
-      "collection": "directus_settings",
-      "field": "command_palette_settings",
-      "special": ["cast-json"],
-      "interface": "input-code",
-      "options": null,
-      "display": "raw",
-      "display_options": null,
-      "readonly": false,
-      "hidden": true,
-      "sort": 1,
-      "width": "full",
-      "translations": null,
-      "note": "Settings for the Command Palette Module.",
       "conditions": null,
       "required": false,
       "group": null,
@@ -5183,7 +5269,9 @@
     "meta": {
       "collection": "form_fields",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -5676,7 +5764,9 @@
     "meta": {
       "collection": "form_fields",
       "field": "choices",
-      "special": ["cast-json"],
+      "special": [
+        "cast-json"
+      ],
       "interface": "list",
       "options": {
         "fields": [
@@ -5788,7 +5878,9 @@
     "meta": {
       "collection": "form_fields",
       "field": "form",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{title}}"
@@ -5882,7 +5974,9 @@
     "meta": {
       "collection": "form_fields",
       "field": "required",
-      "special": ["cast-boolean"],
+      "special": [
+        "cast-boolean"
+      ],
       "interface": "boolean",
       "options": {
         "label": "Required"
@@ -5929,7 +6023,9 @@
     "meta": {
       "collection": "form_fields",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -5976,7 +6072,9 @@
     "meta": {
       "collection": "form_fields",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -6023,7 +6121,9 @@
     "meta": {
       "collection": "form_fields",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -6070,7 +6170,9 @@
     "meta": {
       "collection": "form_fields",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -6117,7 +6219,9 @@
     "meta": {
       "collection": "form_submission_values",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -6207,7 +6311,9 @@
     "meta": {
       "collection": "form_submission_values",
       "field": "field",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{name}} • {{type}}"
@@ -6346,7 +6452,9 @@
     "meta": {
       "collection": "form_submission_values",
       "field": "file",
-      "special": ["file"],
+      "special": [
+        "file"
+      ],
       "interface": "file",
       "options": {
         "folder": "e6308546-92fb-4b10-b586-eefaf1d97f7f"
@@ -6393,7 +6501,9 @@
     "meta": {
       "collection": "form_submission_values",
       "field": "timestamp",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -6440,7 +6550,9 @@
     "meta": {
       "collection": "form_submissions",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": {
         "iconLeft": "vpn_key"
@@ -6487,7 +6599,9 @@
     "meta": {
       "collection": "form_submissions",
       "field": "timestamp",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -6534,7 +6648,9 @@
     "meta": {
       "collection": "form_submissions",
       "field": "form",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{title}}",
@@ -6584,7 +6700,9 @@
     "meta": {
       "collection": "forms",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": {
         "iconLeft": "vpn_key"
@@ -6989,7 +7107,9 @@
     "meta": {
       "collection": "forms",
       "field": "is_active",
-      "special": ["cast-boolean"],
+      "special": [
+        "cast-boolean"
+      ],
       "interface": "boolean",
       "options": {
         "label": "Active"
@@ -7044,7 +7164,9 @@
     "meta": {
       "collection": "forms",
       "field": "emails",
-      "special": ["cast-json"],
+      "special": [
+        "cast-json"
+      ],
       "interface": "list",
       "options": {
         "fields": [
@@ -7167,7 +7289,9 @@
     "meta": {
       "collection": "forms",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -7214,7 +7338,9 @@
     "meta": {
       "collection": "forms",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -7261,7 +7387,9 @@
     "meta": {
       "collection": "forms",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -7308,7 +7436,9 @@
     "meta": {
       "collection": "forms",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -7402,7 +7532,9 @@
     "meta": {
       "collection": "globals",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -7447,7 +7579,9 @@
     "meta": {
       "collection": "globals",
       "field": "social_links",
-      "special": ["cast-json"],
+      "special": [
+        "cast-json"
+      ],
       "interface": "inline-repeater-interface",
       "options": {
         "fields": [
@@ -7760,7 +7894,9 @@
     "meta": {
       "collection": "globals",
       "field": "favicon",
-      "special": ["file"],
+      "special": [
+        "file"
+      ],
       "interface": "file-image",
       "options": {
         "crop": false,
@@ -7808,7 +7944,9 @@
     "meta": {
       "collection": "globals",
       "field": "logo",
-      "special": ["file"],
+      "special": [
+        "file"
+      ],
       "interface": "file-image",
       "options": {
         "crop": false,
@@ -7825,57 +7963,6 @@
       "conditions": null,
       "required": false,
       "group": null,
-      "validation": null,
-      "validation_message": null
-    }
-  },
-  {
-    "collection": "globals",
-    "field": "openai_api_key",
-    "type": "string",
-    "schema": {
-      "name": "openai_api_key",
-      "table": "globals",
-      "data_type": "character varying",
-      "default_value": null,
-      "generation_expression": null,
-      "max_length": 255,
-      "numeric_precision": null,
-      "numeric_scale": null,
-      "is_generated": false,
-      "is_nullable": true,
-      "is_unique": false,
-      "is_indexed": false,
-      "is_primary_key": false,
-      "has_auto_increment": false,
-      "foreign_key_schema": null,
-      "foreign_key_table": null,
-      "foreign_key_column": null,
-      "comment": null
-    },
-    "meta": {
-      "collection": "globals",
-      "field": "openai_api_key",
-      "special": null,
-      "interface": "input",
-      "options": {
-        "trim": true,
-        "iconLeft": "vpn_key_alert",
-        "masked": true
-      },
-      "display": "formatted-value",
-      "display_options": {
-        "masked": true
-      },
-      "readonly": false,
-      "hidden": false,
-      "sort": 2,
-      "width": "half",
-      "translations": null,
-      "note": "Secret OpenAI API key. Don't share with anyone outside your team.",
-      "conditions": null,
-      "required": false,
-      "group": "meta_credentials",
       "validation": null,
       "validation_message": null
     }
@@ -7952,7 +8039,9 @@
     "meta": {
       "collection": "globals",
       "field": "logo_dark_mode",
-      "special": ["file"],
+      "special": [
+        "file"
+      ],
       "interface": "file-image",
       "options": {
         "crop": false,
@@ -8050,7 +8139,9 @@
     "meta": {
       "collection": "globals",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -8097,7 +8188,9 @@
     "meta": {
       "collection": "globals",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -8144,7 +8237,9 @@
     "meta": {
       "collection": "globals",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -8191,7 +8286,9 @@
     "meta": {
       "collection": "globals",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -8330,7 +8427,9 @@
     "meta": {
       "collection": "navigation",
       "field": "is_active",
-      "special": ["cast-boolean"],
+      "special": [
+        "cast-boolean"
+      ],
       "interface": "boolean",
       "options": {
         "label": "Active"
@@ -8385,7 +8484,9 @@
     "meta": {
       "collection": "navigation",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -8432,7 +8533,9 @@
     "meta": {
       "collection": "navigation",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -8479,7 +8582,9 @@
     "meta": {
       "collection": "navigation",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -8526,7 +8631,9 @@
     "meta": {
       "collection": "navigation",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -8573,7 +8680,9 @@
     "meta": {
       "collection": "navigation_items",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -8663,7 +8772,9 @@
     "meta": {
       "collection": "navigation_items",
       "field": "page",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{title}}"
@@ -9082,7 +9193,9 @@
     "meta": {
       "collection": "navigation_items",
       "field": "post",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{title}}"
@@ -9147,7 +9260,9 @@
     "meta": {
       "collection": "navigation_items",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -9194,7 +9309,9 @@
     "meta": {
       "collection": "navigation_items",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -9241,7 +9358,9 @@
     "meta": {
       "collection": "navigation_items",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -9288,7 +9407,9 @@
     "meta": {
       "collection": "navigation_items",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -9335,7 +9456,9 @@
     "meta": {
       "collection": "page_blocks",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -9564,7 +9687,9 @@
     "meta": {
       "collection": "page_blocks",
       "field": "hide_block",
-      "special": ["cast-boolean"],
+      "special": [
+        "cast-boolean"
+      ],
       "interface": "boolean",
       "options": null,
       "display": null,
@@ -9667,7 +9792,9 @@
     "meta": {
       "collection": "page_blocks",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -9714,7 +9841,9 @@
     "meta": {
       "collection": "page_blocks",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -9761,7 +9890,9 @@
     "meta": {
       "collection": "page_blocks",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -9808,7 +9939,9 @@
     "meta": {
       "collection": "page_blocks",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -9855,7 +9988,9 @@
     "meta": {
       "collection": "pages",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -10206,7 +10341,9 @@
     "meta": {
       "collection": "pages",
       "field": "seo",
-      "special": ["cast-json"],
+      "special": [
+        "cast-json"
+      ],
       "interface": "seo-interface",
       "options": {
         "titleTemplate": "{{title}}",
@@ -10256,7 +10393,9 @@
     "meta": {
       "collection": "pages",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -10303,7 +10442,9 @@
     "meta": {
       "collection": "pages",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -10350,7 +10491,9 @@
     "meta": {
       "collection": "pages",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -10397,7 +10540,9 @@
     "meta": {
       "collection": "pages",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -10513,7 +10658,9 @@
     "meta": {
       "collection": "posts",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -10558,7 +10705,9 @@
     "meta": {
       "collection": "posts",
       "field": "image",
-      "special": ["file"],
+      "special": [
+        "file"
+      ],
       "interface": "file-image",
       "options": {
         "crop": false,
@@ -10607,10 +10756,10 @@
       "collection": "posts",
       "field": "slug",
       "special": null,
-      "interface": "extension-wpslug",
+      "interface": "input",
       "options": {
         "font": "monospace",
-        "template": "{{title}}",
+        "slug": true,
         "placeholder": null
       },
       "display": "formatted-value",
@@ -10883,7 +11032,9 @@
     "meta": {
       "collection": "posts",
       "field": "author",
-      "special": ["m2o"],
+      "special": [
+        "m2o"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar.$thumbnail}} {{first_name}} {{last_name}}"
@@ -11001,7 +11152,9 @@
     "meta": {
       "collection": "posts",
       "field": "seo",
-      "special": ["cast-json"],
+      "special": [
+        "cast-json"
+      ],
       "interface": "seo-interface",
       "options": {
         "titleTemplate": "{{title}}",
@@ -11053,7 +11206,9 @@
     "meta": {
       "collection": "posts",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -11100,7 +11255,9 @@
     "meta": {
       "collection": "posts",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -11147,7 +11304,9 @@
     "meta": {
       "collection": "posts",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -11194,7 +11353,9 @@
     "meta": {
       "collection": "posts",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -11241,7 +11402,9 @@
     "meta": {
       "collection": "redirects",
       "field": "id",
-      "special": ["uuid"],
+      "special": [
+        "uuid"
+      ],
       "interface": "input",
       "options": null,
       "display": null,
@@ -11524,7 +11687,9 @@
     "meta": {
       "collection": "redirects",
       "field": "date_created",
-      "special": ["date-created"],
+      "special": [
+        "date-created"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -11571,7 +11736,9 @@
     "meta": {
       "collection": "redirects",
       "field": "user_created",
-      "special": ["user-created"],
+      "special": [
+        "user-created"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -11618,7 +11785,9 @@
     "meta": {
       "collection": "redirects",
       "field": "date_updated",
-      "special": ["date-updated"],
+      "special": [
+        "date-updated"
+      ],
       "interface": "datetime",
       "options": null,
       "display": "datetime",
@@ -11665,7 +11834,9 @@
     "meta": {
       "collection": "redirects",
       "field": "user_updated",
-      "special": ["user-updated"],
+      "special": [
+        "user-updated"
+      ],
       "interface": "select-dropdown-m2o",
       "options": {
         "template": "{{avatar}} {{first_name}} {{last_name}}"
@@ -11693,7 +11864,9 @@
     "meta": {
       "collection": "block_pricing",
       "field": "pricing_cards",
-      "special": ["o2m"],
+      "special": [
+        "o2m"
+      ],
       "interface": "list-o2m",
       "options": {
         "template": "{{title}} • {{price}}"
@@ -11721,7 +11894,10 @@
     "meta": {
       "collection": "pages",
       "field": "meta_divider_content",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-divider",
       "options": {
         "icon": "format_paragraph",
@@ -11751,7 +11927,10 @@
     "meta": {
       "collection": "globals",
       "field": "divider_logo",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-divider",
       "options": {
         "color": "#A2B5CD",
@@ -11781,7 +11960,9 @@
     "meta": {
       "collection": "block_button_group",
       "field": "buttons",
-      "special": ["o2m"],
+      "special": [
+        "o2m"
+      ],
       "interface": "list-o2m",
       "options": {
         "enableLink": true,
@@ -11812,7 +11993,11 @@
     "meta": {
       "collection": "globals",
       "field": "meta_credentials",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-detail",
       "options": {
         "headerIcon": "warning",
@@ -11846,7 +12031,9 @@
     "meta": {
       "collection": "forms",
       "field": "fields",
-      "special": ["o2m"],
+      "special": [
+        "o2m"
+      ],
       "interface": "list-o2m",
       "options": {
         "template": "{{name}} • {{type}}",
@@ -11878,7 +12065,10 @@
     "meta": {
       "collection": "globals",
       "field": "meta_divider_globals",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-divider",
       "options": {
         "inlineTitle": true,
@@ -11909,10 +12099,17 @@
     "meta": {
       "collection": "form_submissions",
       "field": "values",
-      "special": ["o2m"],
+      "special": [
+        "o2m"
+      ],
       "interface": "list-o2m",
       "options": {
-        "fields": ["field.label", "value", "field.type", "file"],
+        "fields": [
+          "field.label",
+          "value",
+          "field.type",
+          "file"
+        ],
         "enableSearchFilter": true,
         "sort": "sort",
         "template": "{{value}} • {{field}}",
@@ -11957,7 +12154,10 @@
     "meta": {
       "collection": "posts",
       "field": "meta_divider_info",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-divider",
       "options": {
         "icon": "calendar_month",
@@ -11987,7 +12187,10 @@
     "meta": {
       "collection": "pages",
       "field": "meta_m2a_button",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "directus-labs-experimental-m2a-interface",
       "options": {
         "target": "above"
@@ -12015,7 +12218,9 @@
     "meta": {
       "collection": "pages",
       "field": "blocks",
-      "special": ["m2a"],
+      "special": [
+        "m2a"
+      ],
       "interface": "list-m2a",
       "options": {
         "prefix": null,
@@ -12046,11 +12251,17 @@
     "meta": {
       "collection": "forms",
       "field": "submissions",
-      "special": ["o2m"],
+      "special": [
+        "o2m"
+      ],
       "interface": "list-o2m",
       "options": {
         "layout": "table",
-        "fields": ["timestamp", "values.value", "values.field.name"],
+        "fields": [
+          "timestamp",
+          "values.value",
+          "values.field.name"
+        ],
         "sort": "timestamp",
         "enableCreate": false,
         "enableSelect": false,
@@ -12083,7 +12294,11 @@
     "meta": {
       "collection": "forms",
       "field": "meta_fields",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-raw",
       "options": null,
       "display": null,
@@ -12114,7 +12329,11 @@
     "meta": {
       "collection": "forms",
       "field": "meta_tabs",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-tabs",
       "options": null,
       "display": null,
@@ -12145,7 +12364,10 @@
     "meta": {
       "collection": "pages",
       "field": "meta_notice_pagebuilder",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-notice",
       "options": {
         "text": "Build dynamic pages quickly using ready-made blocks. <a href=\"https://directus.io/docs/tutorials/getting-started/create-reusable-blocks-with-many-to-any-relationships?ref=simple_cms_notices\" target=\"_blank\">See our documentation to learn more about the Page Builder</a>."
@@ -12173,7 +12395,10 @@
     "meta": {
       "collection": "block_hero",
       "field": "meta_divider_block_image",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-divider",
       "options": {
         "inlineTitle": true,
@@ -12203,7 +12428,10 @@
     "meta": {
       "collection": "globals",
       "field": "meta_notice_globals",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-notice",
       "options": {
         "text": "Globals are settings that are applied across your entire site. Globals use what we call a `singleton` collection type. <a href=\"https://directus.io/features/global-settings\" target=\"_blank\">Learn more about globals and singletons.</a>"
@@ -12231,7 +12459,9 @@
     "meta": {
       "collection": "block_gallery",
       "field": "items",
-      "special": ["files"],
+      "special": [
+        "files"
+      ],
       "interface": "files",
       "options": {
         "folder": "ece7bab9-5433-4a63-b9f7-bde8b517d6d9"
@@ -12259,7 +12489,9 @@
     "meta": {
       "collection": "navigation_items",
       "field": "children",
-      "special": ["o2m"],
+      "special": [
+        "o2m"
+      ],
       "interface": "list-o2m",
       "options": {
         "template": "{{title}} • {{type}}",
@@ -12332,7 +12564,10 @@
     "meta": {
       "collection": "forms",
       "field": "meta_notice_form_fields",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-notice",
       "options": {
         "text": " Create custom forms by adding and configuring your desired input fields below. No coding required."
@@ -12360,7 +12595,10 @@
     "meta": {
       "collection": "forms",
       "field": "meta_notice_form_emails",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-notice",
       "options": {
         "text": "Set up automatic emails to notify your team members when forms are submitted, or send confirmation receipts to people who complete your forms."
@@ -12388,7 +12626,11 @@
     "meta": {
       "collection": "forms",
       "field": "meta_emails",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-raw",
       "options": null,
       "display": null,
@@ -12419,7 +12661,10 @@
     "meta": {
       "collection": "forms",
       "field": "meta_notice_form_responses",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-notice",
       "options": {
         "text": "This table displays all responses submitted through this form. Each entry includes the submission timestamp and the values for each form field."
@@ -12447,7 +12692,10 @@
     "meta": {
       "collection": "globals",
       "field": "meta_notice_security",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-notice",
       "options": {
         "color": "warning",
@@ -12477,7 +12725,11 @@
     "meta": {
       "collection": "forms",
       "field": "meta_submissions",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-raw",
       "options": null,
       "display": null,
@@ -12508,7 +12760,9 @@
     "meta": {
       "collection": "directus_users",
       "field": "posts",
-      "special": ["o2m"],
+      "special": [
+        "o2m"
+      ],
       "interface": "list-o2m",
       "options": {
         "template": "{{title}}"
@@ -12536,7 +12790,10 @@
     "meta": {
       "collection": "navigation",
       "field": "meta_notice_navigation",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-notice",
       "options": {
         "text": "Create and manage navigation menus for your website. Each menu can contain multiple links organized into a hierarchy."
@@ -12564,7 +12821,9 @@
     "meta": {
       "collection": "navigation",
       "field": "items",
-      "special": ["o2m"],
+      "special": [
+        "o2m"
+      ],
       "interface": "list-o2m",
       "options": {
         "enableLink": true,
@@ -12615,7 +12874,10 @@
     "meta": {
       "collection": "form_submissions",
       "field": "meta_notice_submissions",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "presentation-notice",
       "options": {
         "text": "Form submissions are configured to be read-only for data integrity reasons. But they are a great candidate for use in [Flows](/admin/settings/flows). Directus Flows is a drag and drop, low-code automation builder to simplify tasks like automatic notifications or sending incoming requests to third party services. <a href=\"https://directus.io/docs/guides/automate/flows?ref=simple_website_cms\" target=\"_blank\">Learn more about Flows.</a>"
@@ -12643,24 +12905,15 @@
     "meta": {
       "collection": "posts",
       "field": "meta_header_image",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "Image",
         "icon": "image",
-        "help": "<p><strong>Need inspiration?</strong> Use Flows like AI Image Generator to generate on-brand images for your post using AI.</p>\n<p><em>Note: This uses OpenAI so you'll need to add your API key in the&nbsp;<a href=\"/admin/content/globals\">Globals</a> collection first.</em></p>",
-        "actions": [
-          {
-            "label": "AI Image Generator",
-            "icon": "image",
-            "type": "normal",
-            "actionType": "flow",
-            "flow": {
-              "key": "d4bbac48-a444-49e0-aedb-9af5273b88df",
-              "collection": "directus_flows"
-            }
-          }
-        ]
+        "help": "<p><strong>Need inspiration?</strong> Use the built-in AI Assistant to generate on-brand images for your post.</p>\n<p><em>Note: Configure an AI provider under Settings &rarr; AI first.</em></p>"
       },
       "display": null,
       "display_options": null,
@@ -12685,7 +12938,10 @@
     "meta": {
       "collection": "block_gallery",
       "field": "meta_header_block_gallery",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "Gallery Block",
@@ -12716,7 +12972,10 @@
     "meta": {
       "collection": "block_hero",
       "field": "meta_header_block_hero",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "Hero Block",
@@ -12747,7 +13006,10 @@
     "meta": {
       "collection": "block_form",
       "field": "meta_header_block_form",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "Form Block",
@@ -12778,7 +13040,10 @@
     "meta": {
       "collection": "block_posts",
       "field": "meta_header_block_posts",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "Posts Block",
@@ -12809,7 +13074,10 @@
     "meta": {
       "collection": "posts",
       "field": "meta_header_posts",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "{{title}}",
@@ -12830,16 +13098,6 @@
             "type": "normal",
             "actionType": "link",
             "url": "/admin/visual/http://localhost:3000/blog/{{slug}}?visual-editing=true"
-          },
-          {
-            "label": "Request Review",
-            "icon": "approval_delegation",
-            "type": "normal",
-            "actionType": "flow",
-            "flow": {
-              "key": "3172d021-0b0f-4d4d-bcca-c5c46eb8fadf",
-              "collection": "directus_flows"
-            }
           }
         ],
         "helpDisplayMode": "modal"
@@ -12867,12 +13125,14 @@
     "meta": {
       "collection": "forms",
       "field": "meta_header_forms",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "{{title}}",
         "help": "<h2>Understanding Forms</h2>\n<p>Forms are reusable components that you create once and can place anywhere on your site using Form blocks. Think of the Forms collection as your form template library - you build the forms here, then use Form blocks to display them on your pages.</p>\n<h3>The Forms &amp; Form Blocks Relationship</h3>\n<ol>\n<li>First, create and configure your form in the Forms collection</li>\n<li>Then, add a Form block to any page where you want the form to appear</li>\n<li>Select your form from the dropdown in the Form block settings</li>\n<li>Customize the block's headline and tagline to match your page context</li>\n</ol>\n<p>This approach lets you:</p>\n<ul>\n<li>Reuse the same form across multiple pages</li>\n<li>Update the form once to change it everywhere</li>\n<li>Maintain consistent data collection</li>\n<li>Track submissions from all instances of the form</li>\n</ul>\n<h2>Creating Forms</h2>\n<h3>Basic Settings</h3>\n<h4>Form Title</h4>\n<p>Internal name to identify your form in the admin panel. Choose something descriptive like:</p>\n<ul>\n<li>\"Newsletter Signup 2024\"</li>\n<li>\"Contact Form - Main\"</li>\n<li>\"Event Registration Form\"</li>\n</ul>\n<h4>Submit Button</h4>\n<p>Customize the text on your submit button. Use action-oriented phrases like:</p>\n<ul>\n<li>\"Send Message\"</li>\n<li>\"Sign Up Now\"</li>\n<li>\"Register Today\"</li>\n</ul>\n<h4>Success Handling</h4>\n<p>Choose what happens after submission:</p>\n<p><strong>Show Message</strong></p>\n<ul>\n<li>Display a custom thank you message</li>\n<li>Confirm the submission was received</li>\n<li>Set expectations for next steps</li>\n</ul>\n<p><strong>Redirect</strong></p>\n<ul>\n<li>Send users to a specific thank you page</li>\n<li>Guide them to relevant content</li>\n<li>Start the next step in their journey</li>\n</ul>\n<h4>Email Notifications</h4>\n<p>Configure automated emails for form submissions:</p>\n<ul>\n<li>Add multiple recipient email addresses</li>\n<li>Customize subject lines and messages</li>\n<li>Include form submission details in the email</li>\n</ul>\n<h4>Active Status</h4>\n<p>Control form availability:</p>\n<ul>\n<li>Enable/disable without deleting</li>\n<li>Temporarily pause data collection</li>\n<li>Test before making public</li>\n</ul>\n<h3>Building Your Form</h3>\n<h4>Available Field Types</h4>\n<ul>\n<li><strong>Text</strong>: Single line text input</li>\n<li><strong>Textarea</strong>: Multi-line text input</li>\n<li><strong>Checkbox</strong>: Single yes/no option</li>\n<li><strong>Checkbox Group</strong>: Multiple selectable options</li>\n<li><strong>Radio</strong>: Single choice from options</li>\n<li><strong>Select</strong>: Dropdown menu</li>\n<li><strong>File</strong>: File upload capability</li>\n<li><strong>Hidden</strong>: Invisible fields for tracking</li>\n</ul>\n<h4>Field Configuration</h4>\n<p><strong>Label</strong> The visible field name shown to users</p>\n<p><strong>Placeholder</strong> Optional hint text inside empty fields</p>\n<p><strong>Help Text</strong> Additional instructions below the field</p>\n<p><strong>Required Fields</strong> Mark essential fields that must be filled out</p>\n<p><strong>Width Options</strong> Control field layout:</p>\n<ul>\n<li>Full width (100%)</li>\n<li>Two-thirds (67%)</li>\n<li>Half (50%)</li>\n<li>One-third (33%)</li>\n</ul>\n<p><strong>Validation:</strong> Here's the available rules</p>\n<ul>\n<li>Email format: <code>email</code></li>\n<li>URL format: <code>url</code></li>\n<li>Minimum length: <code>min:5</code> (replace 5 with desired length)</li>\n<li>Maximum length: <code>max:20</code> (replace 20 with desired length)</li>\n<li>Exact length: <code>length:10</code> (replace 10 with desired length)</li>\n<li>Required fields: Set \"Required\" toggle to true</li>\n</ul>\n<p>You can combine rules with pipes: <code>email|max:255</code></p>\n<h2>Using Forms with Form Blocks</h2>\n<h3>Adding Forms to Pages</h3>\n<ol>\n<li>Add a Form block to your page</li>\n<li>Select your form from the dropdown</li>\n<li>Add an optional headline and tagline</li>\n<li>Preview to check the layout</li>\n</ol>\n<h3>Form Block Customization</h3>\n<ul>\n<li>Add context with a headline</li>\n<li>Provide instructions in the tagline</li>\n<li>Match the form to your page content</li>\n<li>Ensure the form fits your layout</li>\n</ul>\n<h2>Best Practices</h2>\n<h3>Form Design &amp; Experience</h3>\n<ul>\n<li>Keep forms as short as possible - only include essential fields</li>\n<li>Group related fields together logically</li>\n<li>Use clear labels and mark required fields</li>\n<li>Ensure error messages are helpful and specific</li>\n<li>Test on both desktop and mobile devices</li>\n</ul>\n<h3>Data Collection</h3>\n<ul>\n<li>Only collect information you'll actually use</li>\n<li>Follow data protection guidelines</li>\n<li>Review submissions regularly</li>\n</ul>\n<h2>Managing Form Submissions</h2>\n<p>All submissions are stored in the <a href=\"/admin/content/form_submissions\">Form Submissions collection</a>.</p>\n<ul>\n<li>Export data as needed</li>\n<li>Configure email notifications</li>\n<li>Track submission sources</li>\n<li>Monitor submission trends</li>\n</ul>",
-        "actions": [],
         "helpDisplayMode": "modal"
       },
       "display": null,
@@ -12898,7 +13158,10 @@
     "meta": {
       "collection": "form_submissions",
       "field": "meta_header_form_submissions",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "Form Submission",
@@ -12929,7 +13192,10 @@
     "meta": {
       "collection": "navigation",
       "field": "meta_header_navigation",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "{{title}}",
@@ -12959,7 +13225,11 @@
     "meta": {
       "collection": "pages",
       "field": "meta_tabs",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-tabs",
       "options": {
         "fillWidth": true
@@ -12992,7 +13262,10 @@
     "meta": {
       "collection": "redirects",
       "field": "meta_header_redirects",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "{{url_from}} • {{response_code}}",
@@ -13023,7 +13296,11 @@
     "meta": {
       "collection": "posts",
       "field": "meta_content",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-raw",
       "options": null,
       "display": null,
@@ -13054,7 +13331,11 @@
     "meta": {
       "collection": "posts",
       "field": "meta_seo",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-raw",
       "options": null,
       "display": null,
@@ -13085,24 +13366,15 @@
     "meta": {
       "collection": "posts",
       "field": "meta_header_content",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "Content",
         "icon": "text_snippet",
-        "help": "<p><strong>Need inspiration?</strong> Use Flows like AI Ghostwriter to help draft your content.</p>\n<p><em>Note: This uses OpenAI so you'll need to add your API key in the&nbsp;<a href=\"/admin/content/globals\">Globals</a> collection first.</em></p>",
-        "actions": [
-          {
-            "label": "AI Ghostwriter",
-            "icon": "text_increase",
-            "type": "normal",
-            "actionType": "flow",
-            "flow": {
-              "key": "5915dd55-fff8-4d47-b48c-a0e42e5033c1",
-              "collection": "directus_flows"
-            }
-          }
-        ]
+        "help": "<p><strong>Need inspiration?</strong> Use the built-in AI Assistant to help draft your content.</p>\n<p><em>Note: Configure an AI provider under Settings &rarr; AI first.</em></p>"
       },
       "display": null,
       "display_options": null,
@@ -13127,7 +13399,10 @@
     "meta": {
       "collection": "globals",
       "field": "meta_header_globals",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "{{title}} • Site Settings",
@@ -13158,7 +13433,10 @@
     "meta": {
       "collection": "block_richtext",
       "field": "meta_header_block_richtext",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "Rich Text Block",
@@ -13189,7 +13467,11 @@
     "meta": {
       "collection": "posts",
       "field": "meta_tabs",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-tabs",
       "options": {
         "fillWidth": true
@@ -13222,7 +13504,10 @@
     "meta": {
       "collection": "block_pricing",
       "field": "meta_header_block_pricing",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "help": "<p>Display your product or service pricing options in a clear, comparative format. Use this when:</p>\n<ul>\n<li>Showcasing different service tiers</li>\n<li>Highlighting feature differences between plans</li>\n<li>Promoting special offers or featured plans</li>\n<li>Presenting subscription options</li>\n</ul>\n<p>Best practices:</p>\n<ul>\n<li>Use clear, benefit-focused plan names</li>\n<li>Highlight your recommended or most popular option</li>\n<li>Keep feature lists scannable and easy to compare</li>\n<li>Include clear call-to-action buttons for each plan</li>\n</ul>",
@@ -13253,7 +13538,11 @@
     "meta": {
       "collection": "pages",
       "field": "meta_content",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-raw",
       "options": null,
       "display": null,
@@ -13284,7 +13573,11 @@
     "meta": {
       "collection": "pages",
       "field": "meta_seo",
-      "special": ["alias", "no-data", "group"],
+      "special": [
+        "alias",
+        "no-data",
+        "group"
+      ],
       "interface": "group-raw",
       "options": null,
       "display": null,
@@ -13315,7 +13608,10 @@
     "meta": {
       "collection": "ai_prompts",
       "field": "meta_header_ai_prompts",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "{{name}}",
@@ -13346,7 +13642,10 @@
     "meta": {
       "collection": "pages",
       "field": "meta_header_pages",
-      "special": ["alias", "no-data"],
+      "special": [
+        "alias",
+        "no-data"
+      ],
       "interface": "super-header",
       "options": {
         "title": "{{title}}",
